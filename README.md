@@ -1,7 +1,6 @@
 # About
 
 Simple config store service
-Example config object:
 
 # Run locally
 
